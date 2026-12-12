@@ -1,0 +1,6 @@
+let nextTicket=19;
+const ticket=document.getElementById('ticket'), ticketText=document.getElementById('ticketText'), toast=document.getElementById('ticketToast');
+document.getElementById('getTicket').addEventListener('click',()=>{const id='A-'+String(nextTicket++).padStart(3,'0');ticket.textContent=id;ticketText.textContent='You are in the queue for: '+document.getElementById('reason').value+'.';toast.style.display='block';toast.textContent='Ticket '+id+' created. Please keep this page open and watch the queue status.';});
+document.getElementById('resetTicket').addEventListener('click',()=>{ticket.textContent='Not joined';ticketText.textContent='Your ticket will appear here.';toast.style.display='none';});
+const dateInput=document.getElementById('date');const today=new Date();dateInput.min=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+document.getElementById('bookingForm').addEventListener('submit',e=>{e.preventDefault();const name=document.getElementById('student').value.trim();const date=document.getElementById('date').value;const slot=document.getElementById('slot').value;const out=document.getElementById('bookingToast');out.style.display='block';out.textContent='Appointment request recorded for '+name+' on '+date+' at '+slot+'. (Demo confirmation)';});
