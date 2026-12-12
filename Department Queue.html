@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DeptQueue — Department Office Queue</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><div class="logo">⌁</div>DeptQueue</div><nav><a href="#queue">Live queue</a><a href="#features">How it works</a><a href="#appointment">Appointments</a><a href="#hours">Peak hours</a></nav></header>
+<section class="hero">
+ <div><div class="eyebrow">Less waiting. More doing.</div><h1>Your turn, without<br>the waiting line.</h1><p>A simple digital queue for the department office. Take a ticket, wait wherever you are, and keep track of the counter from your phone.</p><a href="#queue"><button class="btn btn-primary">Get a queue ticket →</button></a></div>
+ <div class="hero-card"><div class="small">NOW SERVING</div><div class="number">A-014</div><div class="status"><span class="dot"></span> Counter 1 is active</div><div class="progress"><span></span></div><div class="rowline"><span>Your estimated wait</span><strong>~ 12 minutes</strong></div><div class="rowline"><span>People ahead</span><strong>3 students</strong></div></div>
+</section>
+<main>
+ <section id="queue">
+  <div class="section-head"><div><h2>Live queue dashboard</h2><p>Join the line digitally and follow your place in the queue.</p></div><span class="tag">● Demo queue</span></div>
+  <div class="grid">
+   <div class="panel"><h3>Take a queue ticket</h3><p class="sub">Choose the reason for your visit. Your ticket number will be generated instantly.</p>
+    <label for="reason">Reason for visit</label><select id="reason"><option>General enquiry</option><option>Document submission</option><option>Certificate / verification</option><option>Fee or payment query</option></select>
+    <div class="ticket-box"><label>YOUR TICKET NUMBER</label><strong id="ticket">Not joined</strong><span class="sub" id="ticketText">Your ticket will appear here.</span></div>
+    <div class="action-row"><button class="btn btn-blue" id="getTicket">Get my ticket</button><button class="btn btn-outline" id="resetTicket">Reset</button></div>
+    <div class="toast" id="ticketToast" role="status"></div>
+    <p class="notice">Demo only: ticket numbers and wait estimates are simulated in this browser. A real deployment would connect to an office queue system and send SMS/app notifications.</p>
+   </div>
+   <div class="panel"><h3>Currently waiting</h3><p class="sub">Illustrative queue status for Counter 1.</p><div class="queue-list">
+    <div class="queue-item"><b>A-014</b><span class="tag">Now serving</span></div><div class="queue-item"><b>A-015</b><span>~ 4 min</span></div><div class="queue-item"><b>A-016</b><span>~ 8 min</span></div><div class="queue-item"><b>A-017</b><span>~ 12 min</span></div><div class="queue-item"><b>A-018</b><span>~ 16 min</span></div>
+   </div><div class="rowline" style="margin-top:12px"><span>Average service time</span><strong>4 minutes / student</strong></div></div>
+  </div>
+ </section>
+ <section id="features" style="margin-top:40px"><div class="section-head"><div><h2>How DeptQueue helps</h2><p>Three practical improvements to the department office experience.</p></div></div>
+  <div class="feature-grid"><div class="feature"><div class="ico">🎟️</div><h3>Digital queue tickets</h3><p>Students take a number and wait elsewhere instead of standing in a crowded line. Notifications can alert them when their turn is near.</p></div><div class="feature"><div class="ico">📅</div><h3>Appointment slots</h3><p>Longer requests can be booked in 10-minute slots, helping students and staff plan their time.</p></div><div class="feature"><div class="ico">📊</div><h3>Peak-hour planning</h3><p>Display busy periods so office staff can prepare extra coverage during deadlines and the start of a semester.</p></div></div>
+ </section>
+ <section id="appointment" style="margin-top:15px"><div class="section-head"><div><h2>Book an appointment</h2><p>Reserve a 10-minute slot for requests that need more time.</p></div></div>
+  <div class="panel"><form id="bookingForm"><div class="form-grid"><div><label for="student">Student name</label><input id="student" placeholder="Enter your name" required></div><div><label for="studentId">Student ID</label><input id="studentId" placeholder="Enter your ID" required></div><div><label for="date">Preferred date</label><input id="date" type="date" required></div><div><label for="slot">Available time slot</label><select id="slot"><option>10:00 AM – 10:10 AM</option><option>10:10 AM – 10:20 AM</option><option>11:00 AM – 11:10 AM</option><option>11:10 AM – 11:20 AM</option><option>2:00 PM – 2:10 PM</option><option>2:10 PM – 2:20 PM</option></select></div></div><button class="btn btn-blue" type="submit">Request appointment</button></form><div class="toast" id="bookingToast" role="status"></div><p class="notice">Demo only: this form confirms a sample booking on this page. A live system needs secure storage and staff-side approval.</p></div>
+ </section>
+ <section id="hours" style="margin-top:40px"><div class="section-head"><div><h2>Know the busy hours</h2><p>Illustrative weekly pattern. The office can update this based on actual footfall.</p></div></div>
+  <div class="panel"><h3>Typical student visits</h3><p class="sub">Plan your visit outside peak periods when possible.</p><div class="hours"><div class="hour"><b>9–10 AM</b><span>Moderate</span></div><div class="hour busy"><b>10–11 AM</b><span>Busy</span></div><div class="hour busy"><b>11–12 PM</b><span>Peak</span></div><div class="hour"><b>12–1 PM</b><span>Moderate</span></div><div class="hour"><b>2–3 PM</b><span>Quiet</span></div></div><p class="notice">Peak hours may increase during semester registration, exam form submissions, and document deadlines.</p></div>
+ </section>
+</main>
+<footer>© 2026 DeptQueue · A student-friendly digital queue management concept for the department office.</footer>
+<script src="script.js"></script>
+</body>
+</html>
